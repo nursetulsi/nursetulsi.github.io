@@ -299,5 +299,5 @@ document.getElementById('shareBtn').addEventListener('click',async()=>{
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
 })();
-</script></body>
+</script><script>document.querySelectorAll('input[type="date"]').forEach(function(d){d.addEventListener('change',function(){if(!d.value)return;var day=new Date(d.value+'T12:00:00').getDay();if([1,4,5].indexOf(day)===-1){alert('Tulsi sees patients on Mondays, Thursdays, and Fridays. Please choose one of those days.');d.value='';}});});</script></body>
 </html>
