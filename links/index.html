@@ -254,7 +254,7 @@ window.renderEstimate=function renderEstimate(){
 }
 box.addEventListener('change',renderEstimate);renderEstimate();
 
-const SKIN=["Melanin-rich","Fair / light","Medium / olive","Acne-prone","Sensitive","Postpartum","Pigment / dark spots","Redness / rosacea","Not sure yet"];
+const SKIN=["Melanin-rich","Fair / light","Medium / olive","Acne-prone","Sensitive","Postpartum","Pigment / dark spots","Redness / rosacea","Dryness","Not sure yet"];
 const skinBox=document.getElementById('skinPills');
 SKIN.forEach(s=>{const l=document.createElement('label');l.innerHTML=`<input type="checkbox" name="skin_type" value="${s}"><span>${s}</span>`;skinBox.appendChild(l)});
 
