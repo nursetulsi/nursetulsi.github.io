@@ -240,7 +240,7 @@ SERVICES.forEach((s,i)=>{
   el.innerHTML=`<input type="checkbox" data-i="${i}"><span><h3>${s.name}</h3><p>${s.desc}</p></span><span class="price">${s.perUnit?money(s.price):"From "+money(s.price)}${s.unit?`<small>${s.unit}</small>`:""}</span>`;
   box.appendChild(el);
 });
-function selected(){return [...box.querySelectorAll('input:checked')].map(c=>SERVICES[+c.dataset.i])}
+function selected(){return [...box.querySelectorAll('input[data-i]:checked')].map(c=>SERVICES[+c.dataset.i])}
 function renderEstimate(){
   const sel=selected(),rows=document.getElementById('estimateRows');
   let html='<div class="row"><span>Complimentary consultation</span><span>Free</span></div>';
