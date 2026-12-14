@@ -115,18 +115,28 @@ textarea{min-height:96px;resize:vertical}
   </div>
 
   <p class="section-label">Start here</p>
+  <a class="link" href="#pricing" onclick="document.getElementById('pricingDetails').open=true">
+    <span class="icon">◐</span>
+    <span><h3>Service menu &amp; estimate builder</h3><p>See pricing and build your starting estimate</p></span>
+    <span class="arrow">↓</span>
+  </a>
   <a class="link feature" href="#book">
     <span class="icon">✦</span>
     <span><h3>Request a consultation</h3><p>Complimentary · virtual or in person</p></span>
     <span class="arrow">↓</span>
   </a>
-  <a class="link" href="#pricing">
-    <span class="icon">◐</span>
-    <span><h3>Service menu &amp; estimate</h3><p>Build your starting estimate below</p></span>
+  <a class="link" href="#results">
+    <span class="icon">◎</span>
+    <span><h3>See results</h3><p>Natural lips, honestly shown</p></span>
     <span class="arrow">↓</span>
   </a>
+  <a class="link" href="../aesthetics-diary.html">
+    <span class="icon">✿</span>
+    <span><h3>The Aesthetics Diary</h3><p>Notes on skin, science, and becoming</p></span>
+    <span class="arrow">→</span>
+  </a>
 
-  <p class="section-label" id="pricing">Service menu</p>
+  <details id="pricingDetails" style="margin-top:8px"><summary style="list-style:none;cursor:pointer;background:#fffaf6;border:1px solid var(--line);border-radius:22px;padding:18px;font-weight:700;font-size:16.5px;display:flex;justify-content:space-between;align-items:center">Service menu &amp; estimate <span>▾</span></summary><div style="padding-top:6px"><p class="section-label" id="pricing">Service menu</p>
   <h2 class="title">Build your estimate</h2>
   <p class="sub">Select what you’re interested in. Your complimentary consultation is included. Final plans and pricing are confirmed at consultation.</p>
   <div id="services"></div>
@@ -153,7 +163,8 @@ document.querySelectorAll('.toxin-estimator').forEach(function(box){
     box.dataset.summary=names.length?(names.join(', ')+': est. '+lo+'-'+hi+' units'):'';
   });
 });
-</script><p class="section-label" id="book">Book with me</p>
+</script></div></details>
+  <p class="section-label" id="book">Book with me</p>
   <h2 class="title">Request an appointment</h2>
   <p class="sub">Tell Tulsi what you’re interested in and she’ll handle the booking from there.</p>
 
@@ -184,7 +195,7 @@ document.querySelectorAll('.toxin-estimator').forEach(function(box){
     <p>Thank you. Tulsi will reach out to confirm your complimentary consultation.</p>
   </div>
 
-  <p class="section-label">Results</p>
+  <p class="section-label" id="results">Results</p>
   <h2 class="title">Subtle, balanced, still you.</h2>
   <p class="sub">Healing shown honestly. Individual results vary.</p>
   <div class="results">
@@ -201,7 +212,7 @@ document.querySelectorAll('.toxin-estimator').forEach(function(box){
   <p class="note">Maia Plastic Surgery &amp; Medspa<br>8100 Boone Boulevard Suite 730, Tysons, VA 22182<br>Mon–Fri 9:00 AM–5:00 PM<br><br>Educational content only. Treatment candidacy, risks, and final pricing are confirmed during consultation. Individual results vary.</p>
 </div>
 
-<div class="bookbar"><a href="#book">Request a consultation <span>→</span></a></div>
+<div class="bookbar"><a href="https://ig.me/m/nurse.tulsi">DM me <span>→</span></a></div>
 <div class="toast" id="toast">Link copied</div>
 
 <script>
