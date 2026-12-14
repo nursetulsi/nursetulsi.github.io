@@ -146,7 +146,7 @@ textarea{min-height:96px;resize:vertical}
     <p class="fine">Starting prices only. Toxin is priced per unit, and units are confirmed at consultation based on candidacy, product, area, and number of sessions.</p>
   </div>
 
-  <div class="toxin-estimator" style="background:#fff;border:1px solid #ead9d5;border-radius:20px;padding:22px;margin:24px 0">
+  <div class="toxin-estimator" id="toxinPop" style="display:none;background:#fff;border:1px solid #ead9d5;border-radius:20px;padding:22px;margin:24px 0">
 <h3 style="margin-top:0">Toxin unit estimator</h3>
 <p><strong>This is an estimate only.</strong> Typical unit ranges are shown for planning purposes. The number of units you need will be recommended by Tulsi during your consultation, based on your muscle strength, anatomy, and goals. Your final unit count and price may be higher or lower than this estimate.</p>
 <label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="10" data-hi="20" data-name="Forehead lines"> Forehead lines</span><span>typically 10–20 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="15" data-hi="25" data-name="Frown lines (the 11s)"> Frown lines (the 11s)</span><span>typically 15–25 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="12" data-hi="24" data-name="Crow's feet (both sides)"> Crow's feet (both sides)</span><span>typically 12–24 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="2" data-hi="6" data-name="Brow lift"> Brow lift</span><span>typically 2–6 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="4" data-hi="8" data-name="Lip flip"> Lip flip</span><span>typically 4–8 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="30" data-hi="60" data-name="Masseter / jaw (both sides)"> Masseter / jaw (both sides)</span><span>typically 30–60 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="20" data-hi="40" data-name="Neck bands (platysma)"> Neck bands (platysma)</span><span>typically 20–40 units</span></label>
@@ -297,6 +297,22 @@ document.getElementById('shareBtn').addEventListener('click',async()=>{
   }
   document.addEventListener('click',function(){setTimeout(syncFromEstimator,50);});
   document.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('#services'))setTimeout(syncFromEstimator,50);});
+})();
+</script><script>
+(function(){
+ var pop=document.getElementById('toxinPop');
+ function wire(){
+  var boxes=document.querySelectorAll('#services input[type=checkbox]');
+  boxes.forEach(function(c){
+   var card=c.closest('.service'); var h=card&&card.querySelector('h3');
+   if(h&&h.textContent.trim()==='Toxin'){
+     card.after(pop);
+     c.addEventListener('change',function(){pop.style.display=c.checked?'block':'none';});
+     pop.style.display=c.checked?'block':'none';
+   }
+  });
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
 })();
 </script></body>
 </html>
