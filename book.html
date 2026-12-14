@@ -33,4 +33,4 @@ document.querySelectorAll('.toxin-estimator').forEach(function(box){
   document.addEventListener('click',function(){setTimeout(syncFromEstimator,50);});
   document.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('#services'))setTimeout(syncFromEstimator,50);});
 })();
-</script></body></html>
+</script><script>document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);d.append('_subject','New consultation request: '+(d.get('name')||''));fetch('https://formsubmit.co/ajax/nursetulsi2016@gmail.com',{method:'POST',body:d,headers:{Accept:'application/json'}}).then(function(){f.innerHTML='<h3>Request received.</h3><p>Tulsi will be in touch soon.</p>';}).catch(function(){alert('Something went wrong. Please DM @nurse.tulsi on Instagram.');});});});</script></body></html>

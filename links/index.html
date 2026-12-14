@@ -257,7 +257,7 @@ const skinBox=document.getElementById('skinPills');
 SKIN.forEach(s=>{const l=document.createElement('label');l.innerHTML=`<input type="checkbox" name="skin_type" value="${s}"><span>${s}</span>`;skinBox.appendChild(l)});
 
 // FORM_ENDPOINT is wired after approval of the example submission email.
-const FORM_ENDPOINT="";
+const FORM_ENDPOINT="https://formsubmit.co/ajax/nursetulsi2016@gmail.com";
 document.getElementById('bookForm').addEventListener('submit',async e=>{
   e.preventDefault();
   const f=e.target,data=new FormData(f);
