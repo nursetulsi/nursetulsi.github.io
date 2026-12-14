@@ -137,7 +137,24 @@ textarea{min-height:96px;resize:vertical}
     <p class="fine">Starting prices only. Toxin is priced per unit, and units are confirmed at consultation based on candidacy, product, area, and number of sessions.</p>
   </div>
 
-  <p class="section-label" id="book">Book with me</p>
+  <div class="toxin-estimator" style="background:#fff;border:1px solid #ead9d5;border-radius:20px;padding:22px;margin:24px 0">
+<h3 style="margin-top:0">Toxin unit estimator</h3>
+<p><strong>This is an estimate only.</strong> Typical unit ranges are shown for planning purposes. The number of units you need will be recommended by Tulsi during your consultation, based on your muscle strength, anatomy, and goals. Your final unit count and price may be higher or lower than this estimate.</p>
+<label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="10" data-hi="20" data-name="Forehead lines"> Forehead lines</span><span>typically 10–20 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="15" data-hi="25" data-name="Frown lines (the 11s)"> Frown lines (the 11s)</span><span>typically 15–25 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="12" data-hi="24" data-name="Crow's feet (both sides)"> Crow's feet (both sides)</span><span>typically 12–24 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="2" data-hi="6" data-name="Brow lift"> Brow lift</span><span>typically 2–6 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="4" data-hi="8" data-name="Lip flip"> Lip flip</span><span>typically 4–8 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="30" data-hi="60" data-name="Masseter / jaw (both sides)"> Masseter / jaw (both sides)</span><span>typically 30–60 units</span></label><label style="display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ead9d5;cursor:pointer"><span><input type="checkbox" class="toxin-area" data-lo="20" data-hi="40" data-name="Neck bands (platysma)"> Neck bands (platysma)</span><span>typically 20–40 units</span></label>
+<p class="toxin-out" style="font-weight:700;margin:16px 0 0">Select areas above to estimate your units at $16 per unit.</p>
+<p style="font-size:13px;opacity:.75">Estimate only, not a quote or a treatment recommendation. Final units are determined at consultation.</p>
+</div>
+<script>
+document.querySelectorAll('.toxin-estimator').forEach(function(box){
+  var out=box.querySelector('.toxin-out');
+  box.addEventListener('change',function(){
+    var lo=0,hi=0,names=[];
+    box.querySelectorAll('.toxin-area:checked').forEach(function(c){lo+=+c.dataset.lo;hi+=+c.dataset.hi;names.push(c.dataset.name);});
+    out.textContent=names.length?('Estimated '+lo+'–'+hi+' units · about $'+(lo*16).toLocaleString()+'–$'+(hi*16).toLocaleString()+' at $16/unit. Estimate only. Tulsi will recommend your actual units at consultation.'):'Select areas above to estimate your units at $16 per unit.';
+    box.dataset.summary=names.length?(names.join(', ')+': est. '+lo+'-'+hi+' units'):'';
+  });
+});
+</script><p class="section-label" id="book">Book with me</p>
   <h2 class="title">Request an appointment</h2>
   <p class="sub">Tell Tulsi what you’re interested in and she’ll handle the booking from there.</p>
 
