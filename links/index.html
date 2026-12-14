@@ -126,11 +126,6 @@ textarea{min-height:96px;resize:vertical}
     <span><h3>Service menu &amp; estimate</h3><p>Build your starting estimate below</p></span>
     <span class="arrow">↓</span>
   </a>
-  <a class="link" href="tel:+17035744500">
-    <span class="icon">☎</span>
-    <span><h3>Call to book</h3><p>Maia Plastic Surgery &amp; Medspa · (703) 574-4500</p></span>
-    <span class="arrow">→</span>
-  </a>
 
   <p class="section-label" id="pricing">Service menu</p>
   <h2 class="title">Build your estimate</h2>
@@ -182,20 +177,13 @@ textarea{min-height:96px;resize:vertical}
     <figure><img src="assets/result-lips-healing.jpg" alt="Lip filler healing shown over two weeks"><figcaption>Lip healing, honestly shown</figcaption></figure>
   </div>
 
-  <p class="section-label">Free guides</p>
-  <a class="link" href="resources/melanin-rich-skin-starter-guide.pdf"><span class="icon">✿</span><span><h3>Melanin-rich skin starter guide</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
-  <a class="link" href="resources/postpartum-skin-reset.pdf"><span class="icon">✿</span><span><h3>Postpartum skin reset</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
-  <a class="link" href="resources/natural-lip-filler-prep.pdf"><span class="icon">✿</span><span><h3>Natural lip filler prep</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
-  <a class="link" href="resources/acne-prone-skin-guide.pdf"><span class="icon">✿</span><span><h3>Acne-prone skin guide</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
-  <a class="link" href="resources/preventive-aging-guide.pdf"><span class="icon">✿</span><span><h3>Preventive aging guide</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
-
   <p class="section-label">Connect</p>
   <div class="duo">
     <a class="link" href="https://www.instagram.com/nurse.tulsi/"><span class="icon">◎</span><span><h3>Instagram</h3><p>@nurse.tulsi</p></span></a>
     <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Maia+Plastic+Surgery+%26+Medspa+8100+Boone+Blvd+Suite+730+Tysons+VA+22182"><span class="icon">⌖</span><span><h3>Directions</h3><p>8100 Boone Blvd, Tysons</p></span></a>
   </div>
 
-  <p class="note">Maia Plastic Surgery &amp; Medspa<br>8100 Boone Boulevard Suite 730, Tysons, VA 22182<br>Mon–Fri 9:00 AM–5:00 PM · (703) 574-4500<br><br>Educational content only. Treatment candidacy, risks, and final pricing are confirmed during consultation. Individual results vary.</p>
+  <p class="note">Maia Plastic Surgery &amp; Medspa<br>8100 Boone Boulevard Suite 730, Tysons, VA 22182<br>Mon–Fri 9:00 AM–5:00 PM<br><br>Educational content only. Treatment candidacy, risks, and final pricing are confirmed during consultation. Individual results vary.</p>
 </div>
 
 <div class="bookbar"><a href="#book">Request a consultation <span>→</span></a></div>
@@ -250,7 +238,7 @@ document.getElementById('bookForm').addEventListener('submit',async e=>{
     if(!r.ok)throw new Error();
     f.style.display='none';document.getElementById('successBox').style.display='block';
     document.getElementById('successBox').scrollIntoView({behavior:'smooth',block:'center'});
-  }catch(_){btn.disabled=false;btn.textContent='Request an appointment';alert('Something went wrong. Please call (703) 574-4500 to book.')}
+  }catch(_){btn.disabled=false;btn.textContent='Request an appointment';alert('Something went wrong. Please try again.')}
 });
 
 const toast=document.getElementById('toast');
