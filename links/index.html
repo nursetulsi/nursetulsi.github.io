@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nurse Tulsi — Book, Pricing & Results</title>
+<meta name="description" content="Nurse Tulsi Shah Bhargava, MSN, APRN, NP-BC. Natural facial balancing, lip filler, and care for melanin-rich, acne-prone, and postpartum skin in Tysons, Virginia.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:title" content="Nurse Tulsi — The Art of Becoming">
+<meta property="og:description" content="Book a complimentary consultation, build your estimate, and see results.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/tulsi-portrait.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#21151b;--cream:#fbf5ef;--blush:#f3d9d7;--rose:#c97b84;--card:#fffaf6;--line:rgba(33,21,27,.12)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:radial-gradient(120% 50% at 50% -10%,#f7e3dd 0%,transparent 60%),linear-gradient(180deg,#fdf8f2,#f8ece6 55%,#f3e2dc);min-height:100svh}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:480px;margin:0 auto;padding:0 18px calc(96px + env(safe-area-inset-bottom))}
+.logo-bar{background:#000;border-radius:0 0 30px 30px;margin:0 -18px;padding:26px 18px 20px;text-align:center;position:relative}
+.logo-bar img{width:min(270px,72vw);display:block;margin:0 auto}
+.share{position:absolute;top:14px;right:14px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:8px 13px;font:600 12.5px Inter;cursor:pointer}
+.hero{position:relative;margin-top:16px;border-radius:34px;overflow:hidden;background:#171114;color:#fff;box-shadow:0 24px 50px rgba(60,30,40,.28)}
+.hero img{display:block;width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:62% 16%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(23,17,20,.84) 90%)}
+.hero-copy{position:absolute;z-index:2;left:22px;right:22px;bottom:20px}
+.kicker{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#f2cfc9;font-weight:700;margin:0 0 8px}
+h1{font-family:Fraunces,serif;font-weight:500;font-size:43px;line-height:1.02;margin:0}
+h1 em{font-style:italic;color:#f3c6c0}
+.hero-copy p{margin:10px 0 0;font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.9);max-width:34ch}
+.badge{position:absolute;z-index:2;top:16px;left:16px;background:rgba(23,17,20,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:8px 13px;font-size:12px;font-weight:600}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.cred{font-size:12px;font-weight:600;border:1px solid var(--line);background:rgba(255,255,255,.6);border-radius:999px;padding:8px 12px}
+.section-label{font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:700;color:#8a6a70;margin:28px 4px 12px}
+h2.title{font-family:Fraunces,serif;font-weight:500;font-size:30px;margin:0 4px 6px}
+.sub{margin:0 4px 14px;font-size:14px;line-height:1.55;color:#6f585f}
+.link{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:0 6px 18px rgba(90,50,60,.06)}
+.link:active{transform:scale(.985)}
+.link .thumb{flex:0 0 58px;width:58px;height:58px;border-radius:16px;object-fit:cover}
+.link .icon{flex:0 0 58px;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(140deg,var(--blush),#ecd2c8);font-size:22px}
+.link h3{font-size:16.5px;margin:0}
+.link p{margin:3px 0 0;font-size:13px;line-height:1.45;color:#6f585f}
+.arrow{margin-left:auto;flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:#fff}
+.link.feature{background:#171114;color:#fff;border-color:#171114}
+.link.feature p{color:rgba(255,255,255,.75)}
+.link.feature .arrow{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#fff}
+.link.feature .icon{background:linear-gradient(140deg,#e8b4ac,#c97b84)}
+/* pricing */
+.service{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:15px 16px;margin-bottom:10px;cursor:pointer}
+.service input{margin-top:3px;width:19px;height:19px;accent-color:#21151b;flex:0 0 auto}
+.service h3{margin:0;font-size:15.5px}
+.service p{margin:3px 0 0;font-size:12.5px;line-height:1.45;color:#6f585f}
+.price{margin-left:auto;text-align:right;font-weight:700;font-size:14.5px;white-space:nowrap}
+.price small{display:block;font-weight:500;color:#8a6a70;font-size:11px}
+.estimate{background:#171114;color:#fff;border-radius:22px;padding:18px;margin:14px 0 4px}
+.estimate .row{display:flex;justify-content:space-between;gap:14px;font-size:14px;padding:5px 0;color:rgba(255,255,255,.85)}
+.estimate .total{border-top:1px solid rgba(255,255,255,.2);margin-top:10px;padding-top:12px;font-size:16px;font-weight:700;color:#fff}
+.estimate .fine{font-size:11.5px;line-height:1.55;color:rgba(255,255,255,.6);margin:10px 0 0}
+/* form */
+form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px 18px;box-shadow:0 6px 18px rgba(90,50,60,.06)}
+label{display:block;font-size:13px;font-weight:600;margin:16px 0 7px}
+label:first-child{margin-top:0}
+input[type=text],input[type=email],input[type=tel],input[type=date],select,textarea{width:100%;border:1px solid var(--line);border-radius:14px;padding:13px 14px;font:400 15px Inter;background:#fff;color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills label{margin:0;font-weight:500}
+.pills input{position:absolute;opacity:0}
+.pills span{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font-size:13px;cursor:pointer}
+.pills input:checked+span{background:#21151b;color:#fff;border-color:#21151b}
+.submit{width:100%;margin-top:22px;background:#21151b;color:#fff;border:0;border-radius:999px;padding:16px;font:700 15.5px Inter;cursor:pointer}
+.submit:active{transform:scale(.985)}
+.form-note{font-size:12px;line-height:1.55;color:#8a6a70;margin:12px 2px 0;text-align:center}
+.success{display:none;background:#171114;color:#fff;border-radius:24px;padding:26px 22px;text-align:center}
+.success h3{font-family:Fraunces,serif;font-weight:500;font-size:26px;margin:0 0 8px}
+.success p{margin:0;font-size:14px;line-height:1.6;color:rgba(255,255,255,.85)}
+/* results */
+.results{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.results figure{margin:0;border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.results img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.results figcaption{font-size:12px;font-weight:600;padding:10px 12px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo .link{flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:0}
+.duo .arrow{display:none}
+.note{font-size:12px;line-height:1.6;color:#8a6a70;text-align:center;margin:26px 12px 0}
+.bookbar{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:12px 18px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,transparent,rgba(248,236,230,.92) 35%)}
+.bookbar a{display:flex;justify-content:center;align-items:center;gap:10px;max-width:444px;margin:0 auto;background:#21151b;color:#fff;border-radius:999px;padding:17px;font-weight:700;font-size:16px;box-shadow:0 14px 30px rgba(40,20,30,.35)}
+.toast{position:fixed;left:50%;bottom:104px;transform:translate(-50%,16px);background:#21151b;color:#fff;padding:11px 18px;border-radius:999px;font-size:13.5px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:20}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo-bar">
+    <img src="assets/nurse-tulsi-logo-white.png" alt="Nurse Tulsi">
+    <button class="share" id="shareBtn" type="button">Share ↗</button>
+  </div>
+
+  <header class="hero">
+    <img src="assets/tulsi-portrait.jpg" alt="Nurse Tulsi smiling in a pink blazer">
+    <span class="badge">Tysons, Virginia</span>
+    <div class="hero-copy">
+      <p class="kicker">The Art of Becoming</p>
+      <h1>Still you.<br><em>Just rested.</em></h1>
+      <p>Natural facial balancing and honest skin care for melanin-rich, acne-prone, and postpartum skin.</p>
+    </div>
+  </header>
+
+  <div class="creds">
+    <span class="cred">Tulsi Shah Bhargava, MSN, APRN, NP-BC</span>
+    <span class="cred">Board-certified NP</span>
+    <span class="cred">Lead Injector</span>
+  </div>
+
+  <p class="section-label">Start here</p>
+  <a class="link feature" href="#book">
+    <span class="icon">✦</span>
+    <span><h3>Request a consultation</h3><p>Complimentary · virtual or in person</p></span>
+    <span class="arrow">↓</span>
+  </a>
+  <a class="link" href="#pricing">
+    <span class="icon">◐</span>
+    <span><h3>Service menu &amp; estimate</h3><p>Build your starting estimate below</p></span>
+    <span class="arrow">↓</span>
+  </a>
+  <a class="link" href="tel:+17035744500">
+    <span class="icon">☎</span>
+    <span><h3>Call to book</h3><p>Maia Plastic Surgery &amp; Medspa · (703) 574-4500</p></span>
+    <span class="arrow">→</span>
+  </a>
+
+  <p class="section-label" id="pricing">Service menu</p>
+  <h2 class="title">Build your estimate</h2>
+  <p class="sub">Select what you’re interested in. Your complimentary consultation is included. Final plans and pricing are confirmed at consultation.</p>
+  <div id="services"></div>
+  <div class="estimate">
+    <div id="estimateRows"><div class="row"><span>Complimentary consultation</span><span>Free</span></div></div>
+    <div class="row total"><span>Estimated starting total</span><span id="estimateTotal">—</span></div>
+    <p class="fine">Starting prices only. Toxin is priced per unit, and units are confirmed at consultation based on candidacy, product, area, and number of sessions.</p>
+  </div>
+
+  <p class="section-label" id="book">Book with me</p>
+  <h2 class="title">Request an appointment</h2>
+  <p class="sub">Tell Tulsi what you’re interested in and she’ll handle the booking from there.</p>
+
+  <form id="bookForm">
+    <label for="name">Full name</label>
+    <input id="name" name="name" type="text" autocomplete="name" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="phone">Phone</label>
+    <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+    <label for="date">Preferred date</label>
+    <input id="date" name="preferred_date" type="date">
+    <label>Consultation type</label>
+    <div class="pills">
+      <label><input type="radio" name="consultation_type" value="In person" checked><span>In person</span></label>
+      <label><input type="radio" name="consultation_type" value="Virtual"><span>Virtual</span></label>
+    </div>
+    <label>Skin type</label>
+    <div class="pills" id="skinPills"></div>
+    <label for="ethnicity">Ethnicity</label>
+    <input id="ethnicity" name="ethnicity" type="text" placeholder="Optional, helps Tulsi plan for your skin">
+    <label for="noticing">What are you noticing?</label>
+    <textarea id="noticing" name="noticing" placeholder="Tell Tulsi what you’re seeing, and what you’re hoping for"></textarea>
+    <button class="submit" type="submit">Request an appointment</button>
+    <p class="form-note">Your request goes to Tulsi directly. She’ll reach out to confirm your consultation.</p>
+  </form>
+  <div class="success" id="successBox">
+    <h3>Request received.</h3>
+    <p>Thank you. Tulsi will reach out to confirm your complimentary consultation.</p>
+  </div>
+
+  <p class="section-label">Results</p>
+  <h2 class="title">Subtle, balanced, still you.</h2>
+  <p class="sub">Healing shown honestly. Individual results vary.</p>
+  <div class="results">
+    <figure><img src="assets/result-lips-natural.jpg" alt="Natural lip filler result"><figcaption>Natural lips</figcaption></figure>
+    <figure><img src="assets/result-lips-healing.jpg" alt="Lip filler healing shown over two weeks"><figcaption>Lip healing, honestly shown</figcaption></figure>
+  </div>
+
+  <p class="section-label">Free guides</p>
+  <a class="link" href="resources/melanin-rich-skin-starter-guide.pdf"><span class="icon">✿</span><span><h3>Melanin-rich skin starter guide</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
+  <a class="link" href="resources/postpartum-skin-reset.pdf"><span class="icon">✿</span><span><h3>Postpartum skin reset</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
+  <a class="link" href="resources/natural-lip-filler-prep.pdf"><span class="icon">✿</span><span><h3>Natural lip filler prep</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
+  <a class="link" href="resources/acne-prone-skin-guide.pdf"><span class="icon">✿</span><span><h3>Acne-prone skin guide</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
+  <a class="link" href="resources/preventive-aging-guide.pdf"><span class="icon">✿</span><span><h3>Preventive aging guide</h3><p>Free PDF</p></span><span class="arrow">→</span></a>
+
+  <p class="section-label">Connect</p>
+  <div class="duo">
+    <a class="link" href="https://www.instagram.com/nurse.tulsi/"><span class="icon">◎</span><span><h3>Instagram</h3><p>@nurse.tulsi</p></span></a>
+    <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Maia+Plastic+Surgery+%26+Medspa+8100+Boone+Blvd+Suite+730+Tysons+VA+22182"><span class="icon">⌖</span><span><h3>Directions</h3><p>8100 Boone Blvd, Tysons</p></span></a>
+  </div>
+
+  <p class="note">Maia Plastic Surgery &amp; Medspa<br>8100 Boone Boulevard Suite 730, Tysons, VA 22182<br>Mon–Fri 9:00 AM–5:00 PM · (703) 574-4500<br><br>Educational content only. Treatment candidacy, risks, and final pricing are confirmed during consultation. Individual results vary.</p>
+</div>
+
+<div class="bookbar"><a href="#book">Request a consultation <span>→</span></a></div>
+<div class="toast" id="toast">Link copied</div>
+
+<script>
+const SERVICES=[
+ {name:"Toxin",price:16,unit:"per unit",perUnit:true,desc:"Neuromodulator treatment for softening expression lines while keeping natural movement."},
+ {name:"Dermal Filler",price:800,desc:"Facial balancing, lips, cheeks, chin, jawline, and refined volume restoration."},
+ {name:"EZ Gel",price:850,desc:"Regenerative gel treatment for natural-looking rejuvenation, including under-eye."},
+ {name:"Peels",price:550,desc:"Chemical peel options for tone, texture, acne-prone skin, and pigment support."},
+ {name:"Clear + Brilliant",price:750,desc:"Gentle laser resurfacing for glow, texture, and preventive aging."},
+ {name:"BBL / IPL",price:750,desc:"Light-based treatment for pigment and redness; candidacy depends on skin type and prep."},
+ {name:"Microneedling Exosome Facial",price:750,desc:"Collagen-supporting treatment for texture, scars, and overall skin quality."},
+ {name:"Morpheus8",price:5000,unit:"3 sessions",desc:"Radiofrequency microneedling for tightening and texture."}
+];
+const money=n=>"$"+n.toLocaleString();
+const box=document.getElementById('services');
+SERVICES.forEach((s,i)=>{
+  const el=document.createElement('label');el.className='service';
+  el.innerHTML=`<input type="checkbox" data-i="${i}"><span><h3>${s.name}</h3><p>${s.desc}</p></span><span class="price">${s.perUnit?money(s.price):"From "+money(s.price)}${s.unit?`<small>${s.unit}</small>`:""}</span>`;
+  box.appendChild(el);
+});
+function selected(){return [...box.querySelectorAll('input:checked')].map(c=>SERVICES[+c.dataset.i])}
+function renderEstimate(){
+  const sel=selected(),rows=document.getElementById('estimateRows');
+  let html='<div class="row"><span>Complimentary consultation</span><span>Free</span></div>';
+  let total=0,hasPerUnit=false;
+  sel.forEach(s=>{if(s.perUnit){hasPerUnit=true;html+=`<div class="row"><span>${s.name}</span><span>${money(s.price)} / unit</span></div>`}
+    else{total+=s.price;html+=`<div class="row"><span>${s.name}</span><span>from ${money(s.price)}</span></div>`}});
+  rows.innerHTML=html;
+  document.getElementById('estimateTotal').textContent=sel.length?(total?("from "+money(total)+(hasPerUnit?" + toxin units":"")):"priced per unit"):"—";
+}
+box.addEventListener('change',renderEstimate);renderEstimate();
+
+const SKIN=["Melanin-rich","Fair / light","Medium / olive","Acne-prone","Sensitive","Postpartum","Not sure yet"];
+const skinBox=document.getElementById('skinPills');
+SKIN.forEach(s=>{const l=document.createElement('label');l.innerHTML=`<input type="checkbox" name="skin_type" value="${s}"><span>${s}</span>`;skinBox.appendChild(l)});
+
+// FORM_ENDPOINT is wired after approval of the example submission email.
+const FORM_ENDPOINT="";
+document.getElementById('bookForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const f=e.target,data=new FormData(f);
+  const sel=selected();
+  data.append('services_interested',sel.map(s=>s.name).join(', ')||'Not selected yet');
+  data.append('estimate_shown',document.getElementById('estimateTotal').textContent);
+  if(!FORM_ENDPOINT){alert('Booking form preview: forwarding is not wired yet.');return}
+  const btn=f.querySelector('.submit');btn.disabled=true;btn.textContent='Sending…';
+  try{
+    const r=await fetch(FORM_ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'}});
+    if(!r.ok)throw new Error();
+    f.style.display='none';document.getElementById('successBox').style.display='block';
+    document.getElementById('successBox').scrollIntoView({behavior:'smooth',block:'center'});
+  }catch(_){btn.disabled=false;btn.textContent='Request an appointment';alert('Something went wrong. Please call (703) 574-4500 to book.')}
+});
+
+const toast=document.getElementById('toast');
+document.getElementById('shareBtn').addEventListener('click',async()=>{
+  const data={title:'Nurse Tulsi',text:'Book, pricing, and results with Nurse Tulsi',url:location.href};
+  if(navigator.share){try{await navigator.share(data)}catch(e){}}
+  else{await navigator.clipboard.writeText(location.href);toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2200)}
+});
+</script>
+</body>
+</html>
