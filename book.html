@@ -15,7 +15,7 @@ document.querySelectorAll('.toxin-estimator').forEach(function(box){
     var lo=0,hi=0,names=[];
     box.querySelectorAll('.toxin-area:checked').forEach(function(c){lo+=+c.dataset.lo;hi+=+c.dataset.hi;names.push(c.dataset.name);});
     out.textContent=names.length?('Estimated '+lo+'–'+hi+' units · about $'+(lo*16).toLocaleString()+'–$'+(hi*16).toLocaleString()+' at $16/unit. Estimate only. Tulsi will recommend your actual units at consultation.'):'Select areas above to estimate your units at $16 per unit.';
-    box.dataset.summary=names.length?(names.join(', ')+': est. '+lo+'-'+hi+' units'):'';
+    box.dataset.summary=names.length?(names.join(', ')+': est. '+lo+'-'+hi+' units'):''; if(window.renderEstimate)renderEstimate();
   });
 });
 </script></div></section><section class="section" id="estimate"><div class="wrap" style="max-width:760px"><p class="eyebrow">Your estimate</p><h2>Build your estimate</h2><p class="lead">Your complimentary consultation is included — virtual or in person.</p><div class="estimate-panel"><p><strong>Complimentary consultation</strong> — virtual or in person — <strong>Free</strong></p><div data-estimate-list><p class="small" data-estimate-empty>No treatments selected yet. Select services above to build your estimate.</p></div><p class="estimate-total">Estimated starting total: <strong data-estimate-total>—</strong></p><p class="small">Starting prices only. Toxin is priced per unit and units are confirmed at consultation. Final treatment plans and pricing are confirmed at consultation based on candidacy, product, area, and number of sessions.</p></div></div></section>

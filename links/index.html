@@ -161,7 +161,7 @@ document.querySelectorAll('.toxin-estimator').forEach(function(box){
     var lo=0,hi=0,names=[];
     box.querySelectorAll('.toxin-area:checked').forEach(function(c){lo+=+c.dataset.lo;hi+=+c.dataset.hi;names.push(c.dataset.name);});
     out.textContent=names.length?('Estimated '+lo+'–'+hi+' units · about $'+(lo*16).toLocaleString()+'–$'+(hi*16).toLocaleString()+' at $16/unit. Estimate only. Tulsi will recommend your actual units at consultation.'):'Select areas above to estimate your units at $16 per unit.';
-    box.dataset.summary=names.length?(names.join(', ')+': est. '+lo+'-'+hi+' units'):'';
+    box.dataset.summary=names.length?(names.join(', ')+': est. '+lo+'-'+hi+' units'):''; if(window.renderEstimate)renderEstimate();
   });
 });
 </script></div></details>
@@ -241,14 +241,16 @@ SERVICES.forEach((s,i)=>{
   box.appendChild(el);
 });
 function selected(){return [...box.querySelectorAll('input[data-i]:checked')].map(c=>SERVICES[+c.dataset.i])}
-function renderEstimate(){
+window.renderEstimate=function renderEstimate(){
   const sel=selected(),rows=document.getElementById('estimateRows');
   let html='<div class="row"><span>Complimentary consultation</span><span>Free</span></div>';
   let total=0,hasPerUnit=false;
   sel.forEach(s=>{if(s.perUnit){hasPerUnit=true;html+=`<div class="row"><span>${s.name}</span><span>${money(s.price)} / unit</span></div>`}
     else{total+=s.price;html+=`<div class="row"><span>${s.name}</span><span>from ${money(s.price)}</span></div>`}});
   rows.innerHTML=html;
-  document.getElementById('estimateTotal').textContent=sel.length?(total?("from "+money(total)+(hasPerUnit?" + toxin units":"")):"priced per unit"):"—";
+  var tlo=0,thi=0;document.querySelectorAll('.toxin-area:checked').forEach(function(c){tlo+=+c.dataset.lo;thi+=+c.dataset.hi;});
+  var toxinTxt=thi?("toxin est. "+money(tlo*16)+"–"+money(thi*16)):"toxin priced per unit";
+  document.getElementById('estimateTotal').textContent=sel.length?(total?("from "+money(total)+(hasPerUnit?" + "+toxinTxt:"")):(thi?("est. "+money(tlo*16)+"–"+money(thi*16)):"priced per unit")):"—";
 }
 box.addEventListener('change',renderEstimate);renderEstimate();
 
