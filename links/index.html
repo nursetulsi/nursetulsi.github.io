@@ -21,15 +21,15 @@ html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:radial-gradient(120% 50% at 50% -10%,#f7e3dd 0%,transparent 60%),linear-gradient(180deg,#fdf8f2,#f8ece6 55%,#f3e2dc);min-height:100svh}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:480px;margin:0 auto;padding:0 18px calc(96px + env(safe-area-inset-bottom))}
-.logo-bar{background:#000;border-radius:0 0 30px 30px;margin:0 -18px;padding:26px 18px 20px;text-align:center;position:relative}
-.logo-bar img{width:min(270px,72vw);display:block;margin:0 auto}
-.share{position:absolute;top:14px;right:14px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:8px 13px;font:600 12.5px Inter;cursor:pointer}
+.logo-bar{background:transparent;margin:0 -18px;padding:22px 18px 6px;text-align:center;position:relative}
+.logo-bar img{width:min(189px,50vw);display:block;margin:0 auto}
+.share{position:absolute;top:14px;right:14px;border:1px solid var(--line);background:rgba(255,255,255,.65);color:var(--ink);border-radius:999px;padding:8px 13px;font:600 12.5px Inter;cursor:pointer}
 .hero{position:relative;margin-top:16px;border-radius:34px;overflow:hidden;background:#171114;color:#fff;box-shadow:0 24px 50px rgba(60,30,40,.28)}
-.hero img{display:block;width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:62% 16%}
+.hero img{display:block;width:100%;aspect-ratio:4/3.1;object-fit:cover;object-position:58% 12%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(23,17,20,.84) 90%)}
 .hero-copy{position:absolute;z-index:2;left:22px;right:22px;bottom:20px}
 .kicker{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#f2cfc9;font-weight:700;margin:0 0 8px}
-h1{font-family:Fraunces,serif;font-weight:500;font-size:43px;line-height:1.02;margin:0}
+h1{font-family:Fraunces,serif;font-weight:500;font-size:36px;line-height:1.02;margin:0}
 h1 em{font-style:italic;color:#f3c6c0}
 .hero-copy p{margin:10px 0 0;font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.9);max-width:34ch}
 .badge{position:absolute;z-index:2;top:16px;left:16px;background:rgba(23,17,20,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:8px 13px;font-size:12px;font-weight:600}
@@ -95,23 +95,23 @@ textarea{min-height:96px;resize:vertical}
 <body>
 <div class="wrap">
   <div class="logo-bar">
-    <img src="assets/nurse-tulsi-logo-white.png" alt="Nurse Tulsi">
+    <img src="assets/nurse-tulsi-logo-black.png" alt="Nurse Tulsi">
     <button class="share" id="shareBtn" type="button">Share ↗</button>
   </div>
 
   <header class="hero">
     <img src="assets/tulsi-portrait.jpg" alt="Nurse Tulsi smiling in a pink blazer">
-    <span class="badge">Tysons, Virginia</span>
+    <span class="badge">Northern Virginia</span>
     <div class="hero-copy">
       <p class="kicker">The Art of Becoming</p>
       <h1>Still you.<br><em>Just rested.</em></h1>
-      <p>Natural facial balancing and honest skin care for melanin-rich, acne-prone, and postpartum skin.</p>
+      <p>Nurse &amp; a mom here to help women become themselves again 🤎🖤<br>Think Skin × Science &amp; Beauty</p>
     </div>
   </header>
 
   <div class="creds">
-    <span class="cred">Tulsi Shah Bhargava, MSN, APRN, NP-BC</span>
-    <span class="cred">Board-certified NP</span>
+    <span class="cred">Tulsi Bhargava, NP | DMV Aesthetic Injector</span>
+    <span class="cred">Northern Virginia | Aesthetic NP 💉</span>
     <span class="cred">Lead Injector</span>
   </div>
 
@@ -172,10 +172,9 @@ document.querySelectorAll('.toxin-estimator').forEach(function(box){
       <label><input type="radio" name="consultation_type" value="In person" checked><span>In person</span></label>
       <label><input type="radio" name="consultation_type" value="Virtual"><span>Virtual</span></label>
     </div>
-    <label>Skin type</label>
+    <label>Skin type &amp; concerns</label>
     <div class="pills" id="skinPills"></div>
-    <label for="ethnicity">Ethnicity</label>
-    <input id="ethnicity" name="ethnicity" type="text" placeholder="Optional, helps Tulsi plan for your skin">
+    <div class="treat-field" style="margin:16px 0"><p style="font-size:13px;font-weight:600;margin:0 0 8px">Treatments you are interested in</p><p style="font-size:12.5px;opacity:.7;margin:0 0 10px">Select any that apply. If you used the estimate builder above, your selections carry over automatically.</p><label style="display:inline-flex;align-items:center;gap:7px;margin:0 8px 8px 0;padding:9px 13px;border:1px solid #e3d2cc;border-radius:999px;background:#fff;font-weight:500;cursor:pointer"><input type="checkbox" class="treat-check" value="Toxin"> Toxin</label><label style="display:inline-flex;align-items:center;gap:7px;margin:0 8px 8px 0;padding:9px 13px;border:1px solid #e3d2cc;border-radius:999px;background:#fff;font-weight:500;cursor:pointer"><input type="checkbox" class="treat-check" value="Dermal Filler"> Dermal Filler</label><label style="display:inline-flex;align-items:center;gap:7px;margin:0 8px 8px 0;padding:9px 13px;border:1px solid #e3d2cc;border-radius:999px;background:#fff;font-weight:500;cursor:pointer"><input type="checkbox" class="treat-check" value="EZ Gel"> EZ Gel</label><label style="display:inline-flex;align-items:center;gap:7px;margin:0 8px 8px 0;padding:9px 13px;border:1px solid #e3d2cc;border-radius:999px;background:#fff;font-weight:500;cursor:pointer"><input type="checkbox" class="treat-check" value="Peels"> Peels</label><label style="display:inline-flex;align-items:center;gap:7px;margin:0 8px 8px 0;padding:9px 13px;border:1px solid #e3d2cc;border-radius:999px;background:#fff;font-weight:500;cursor:pointer"><input type="checkbox" class="treat-check" value="Clear + Brilliant"> Clear + Brilliant</label><label style="display:inline-flex;align-items:center;gap:7px;margin:0 8px 8px 0;padding:9px 13px;border:1px solid #e3d2cc;border-radius:999px;background:#fff;font-weight:500;cursor:pointer"><input type="checkbox" class="treat-check" value="BBL / IPL"> BBL / IPL</label><label style="display:inline-flex;align-items:center;gap:7px;margin:0 8px 8px 0;padding:9px 13px;border:1px solid #e3d2cc;border-radius:999px;background:#fff;font-weight:500;cursor:pointer"><input type="checkbox" class="treat-check" value="Microneedling Exosome Facial"> Microneedling Exosome Facial</label><label style="display:inline-flex;align-items:center;gap:7px;margin:0 8px 8px 0;padding:9px 13px;border:1px solid #e3d2cc;border-radius:999px;background:#fff;font-weight:500;cursor:pointer"><input type="checkbox" class="treat-check" value="Morpheus8"> Morpheus8</label></div>
     <label for="noticing">What are you noticing?</label>
     <textarea id="noticing" name="noticing" placeholder="Tell Tulsi what you’re seeing, and what you’re hoping for"></textarea>
     <button class="submit" type="submit">Request an appointment</button>
@@ -236,7 +235,7 @@ function renderEstimate(){
 }
 box.addEventListener('change',renderEstimate);renderEstimate();
 
-const SKIN=["Melanin-rich","Fair / light","Medium / olive","Acne-prone","Sensitive","Postpartum","Not sure yet"];
+const SKIN=["Melanin-rich","Fair / light","Medium / olive","Acne-prone","Sensitive","Postpartum","Pigment / dark spots","Redness / rosacea","Not sure yet"];
 const skinBox=document.getElementById('skinPills');
 SKIN.forEach(s=>{const l=document.createElement('label');l.innerHTML=`<input type="checkbox" name="skin_type" value="${s}"><span>${s}</span>`;skinBox.appendChild(l)});
 
@@ -265,5 +264,18 @@ document.getElementById('shareBtn').addEventListener('click',async()=>{
   else{await navigator.clipboard.writeText(location.href);toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2200)}
 });
 </script>
-</body>
+<script>
+(function(){
+  function syncFromEstimator(){
+    var selected=new Set();
+    document.querySelectorAll('.service-select.selected,.service-select[aria-pressed="true"]').forEach(function(c){selected.add(c.dataset.service);});
+    document.querySelectorAll('#services input[type=checkbox]:checked').forEach(function(c){
+      var card=c.closest('.service'); if(card){var h=card.querySelector('h3'); if(h)selected.add(h.textContent.trim());}
+    });
+    if(selected.size)document.querySelectorAll('.treat-check').forEach(function(t){t.checked=selected.has(t.value);});
+  }
+  document.addEventListener('click',function(){setTimeout(syncFromEstimator,50);});
+  document.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('#services'))setTimeout(syncFromEstimator,50);});
+})();
+</script></body>
 </html>
