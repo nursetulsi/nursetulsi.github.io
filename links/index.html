@@ -246,13 +246,16 @@ const skinBox=document.getElementById('skinPills');
 SKIN.forEach(s=>{const l=document.createElement('label');l.innerHTML=`<input type="checkbox" name="skin_type" value="${s}"><span>${s}</span>`;skinBox.appendChild(l)});
 
 // FORM_ENDPOINT is wired after approval of the example submission email.
-const FORM_ENDPOINT="https://formsubmit.co/ajax/nursetulsi2016@gmail.com";
+const FORM_ENDPOINT="https://formspree.io/f/myejpdge";
 document.getElementById('bookForm').addEventListener('submit',async e=>{
   e.preventDefault();
   const f=e.target,data=new FormData(f);
   const sel=selected();
   data.append('services_interested',sel.map(s=>s.name).join(', ')||'Not selected yet');
   data.append('estimate_shown',document.getElementById('estimateTotal').textContent);
+  data.append('treatments_checked',[...f.querySelectorAll('.treat-check:checked')].map(c=>c.value).join(', ')||'None checked');
+  data.append('source_page','Links page booking form');
+  data.append('subject','New consultation request: '+(data.get('name')||''));
   if(!FORM_ENDPOINT){alert('Booking form preview: forwarding is not wired yet.');return}
   const btn=f.querySelector('.submit');btn.disabled=true;btn.textContent='Sending…';
   try{
